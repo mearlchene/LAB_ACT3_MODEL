@@ -6,21 +6,16 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
+
     public function up(): void
     {
         Schema::create('locations', function (Blueprint $table) {
-    $table->id('location_id'); // BIGINT UNSIGNED PRIMARY KEY
+    $table->id('location_id'); 
     $table->string('location_name');
     $table->timestamps();
 });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
         Schema::dropIfExists('locations');
